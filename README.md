@@ -12,4 +12,4 @@ This repository contains a Machine Learning pipeline that predicts disease outco
 ## Tech Stack
 
 
-- Python, Scikit-Learn, XGBoost, Pandas, NumPy, Matplotlib, Seaborn, Gradio
+- Python, Scikit-Learn, XGBoost, Pandas, NumPy, Matplotlib, Seaborn, Gradio.
